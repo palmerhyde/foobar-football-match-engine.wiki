@@ -1,4 +1,14 @@
-###Skill
+###Defending
+
+###Dribbling
+
+###Passing
+
+###Pace
+
+###Physical
+
+###Shooting
 
 * Ball Control
 * Crossing
