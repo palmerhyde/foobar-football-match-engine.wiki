@@ -1,3 +1,6 @@
+Sample players
+http://www.futhead.com/15/players/675/ruud-gullit/
+
 ###Defending
 
 ###Dribbling
