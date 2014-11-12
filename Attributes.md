@@ -1,5 +1,6 @@
-Sample players
-http://www.futhead.com/15/players/675/ruud-gullit/
+Sample players  
+http://www.futhead.com/15/players/675/ruud-gullit/  
+http://www.futwiz.com/en/fifa15/player/james-rodriguez/12891  
 
 ###Defending
 
