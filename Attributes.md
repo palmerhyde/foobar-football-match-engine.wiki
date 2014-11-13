@@ -10,7 +10,8 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
         "country" : "14"       
         "quality" : "gold",
         "position" : "LF,CF,RF,ST",
-        "club":"1,2,5,7,9,10,11,13,15,17,18,19,95,106,109,1796,1799,1806,1952,1960"
+        "club" : "1,2,5",
+        "baseid" : "5471"
     }
 
 ###Defending
