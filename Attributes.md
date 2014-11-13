@@ -2,6 +2,14 @@ Sample players
 http://www.futhead.com/15/players/675/ruud-gullit/  
 http://www.futwiz.com/en/fifa15/player/james-rodriguez/12891  
 
+Ultimate team database
+https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
+
+    {
+        "page" : 1,
+        "country" : "14"
+    }
+
 ###Defending
 
 ###Dribbling
