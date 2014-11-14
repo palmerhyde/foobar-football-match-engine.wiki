@@ -47,13 +47,13 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
 ###Attacking
 
 * Crossing
-* Curve
 * Dribbling
 * Long Passing
 * Short Passing
 
 ###Shooting
 
+* Curve
 * Finishing
 * Long Shots
 * Shot power
