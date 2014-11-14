@@ -19,7 +19,6 @@ Keep / Review
 * Acceleration
 * Aggression
 * Agility
-* Attacking Work Rate
 * Balance
 * Ball Control
 * Base Id
@@ -68,6 +67,7 @@ Keep / Review
 
 Remove
 
+* Attacking Work Rate
 * Birth Date
 * Age
 * Color
@@ -94,7 +94,3 @@ Remove
 ###Shooting
 
 ###General
-
-##Rules
-
-##Cards
