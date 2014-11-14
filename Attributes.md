@@ -14,14 +14,14 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
 
 * Base Id
 * Club
-* Common Name
-* First Name
+* Name
+** Common Name
+** First Name
+** Last Name
 * Foot
 * Head shot (Photos)
 * Id
-* Last name
 * League
-* Name
 * Nation
 * Player Type (Rarity)
 * Position
