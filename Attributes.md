@@ -14,6 +14,78 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
         "baseid" : "5471"
     }
 
+Keep / Review
+
+* Acceleration
+* Aggression
+* Agility
+* Attacking Work Rate
+* Balance
+* Ball Control
+* Base Id
+* Club
+* Common Name
+* Crossing
+* Curve
+* Defensive Work Rate
+* Dribbling
+* Finishing
+* First Name
+* Foot
+* Free Kick Accuracy
+* Goal Keeper - Diving
+* Goal Keeper - Handling
+* Goal Keeper - Kicking
+* Goal Keeper - Positioning
+* Goal Keeper - Reflexes
+* Heading Accuracy
+* Head shot (Photos)
+* Id
+* Interceptions
+* Is Goalkeeper
+* Is Special Type
+* Jumping
+* Last name
+* League
+* Long Passing
+* Long Shots
+* Marking
+* Name
+* Nation
+* Penalties
+* Player Type (Rarity)
+* Position
+* Position Full
+* Positioning
+* Potential
+* Rating
+* Reactions
+* Short Passing
+* Shot power
+* Sliding Tackle
+* Sprint Speed
+* Stamina
+* Standing tackle
+* Strength
+* Traits
+* Vision
+* Volleys
+
+Remove
+
+* Birth Date
+* Age
+* Color
+* Head Shot Image Url
+* Height
+* Item type
+* Play Style
+* Skill Moves
+* Weak Foot
+* Weight
+
+
+
 ###Defending
 
 ###Dribbling
