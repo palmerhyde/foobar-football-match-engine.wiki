@@ -14,56 +14,6 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
         "baseid" : "5471"
     }
 
-Keep / Review
-
-* Acceleration
-* Aggression
-* Agility
-* Balance
-* Ball Control
-* Base Id
-* Club
-* Common Name
-* Crossing
-* Curve
-* Defensive Work Rate
-* Dribbling
-* Finishing
-* First Name
-* Foot
-* Free Kick Accuracy
-* Heading Accuracy
-* Head shot (Photos)
-* Id
-* Interceptions
-* Is Goalkeeper
-* Is Special Type
-* Jumping
-* Last name
-* League
-* Long Passing
-* Long Shots
-* Marking
-* Name
-* Nation
-* Penalties
-* Player Type (Rarity)
-* Position
-* Position Full
-* Positioning
-* Potential
-* Rating
-* Reactions
-* Short Passing
-* Shot power
-* Sliding Tackle
-* Sprint Speed
-* Stamina
-* Standing tackle
-* Strength
-* Traits
-* Vision
-* Volleys
 
 Remove
 
@@ -71,13 +21,36 @@ Remove
 * Birth Date
 * Age
 * Color
+* Defensive Work Rate
 * Head Shot Image Url
 * Height
 * Item type
+* Is Goalkeeper
+* Is Special Type
 * Play Style
+* Position Full
 * Skill Moves
 * Weak Foot
 * Weight
+
+###Base
+
+* Base Id
+* Club
+* Common Name
+* First Name
+* Foot
+* Head shot (Photos)
+* Id
+* Last name
+* League
+* Name
+* Nation
+* Player Type (Rarity)
+* Position
+* Potential
+* Rating
+* Traits
 
 ###Goalkeeping
 
@@ -89,8 +62,40 @@ Remove
 
 ###Defending
 
+* Interceptions
+* Marking
+* Sliding Tackle
+* Standing tackle
+
 ###Attacking
+
+* Crossing
+* Curve
+* Dribbling
+* Long Passing
+* Short Passing
 
 ###Shooting
 
+* Finishing
+* Long Shots
+* Shot power
+* Volleys
+
 ###General
+
+* Acceleration
+* Aggression
+* Agility
+* Balance
+* Ball Control
+* Free Kick Accuracy
+* Heading Accuracy
+* Jumping
+* Penalties
+* Positioning
+* Reactions
+* Strength
+* Sprint Speed
+* Stamina
+* Vision
