@@ -1,7 +1,3 @@
-Sample players  
-http://www.futhead.com/15/players/675/ruud-gullit/  
-http://www.futwiz.com/en/fifa15/player/james-rodriguez/12891  
-
 Ultimate team database
 https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
 
@@ -13,25 +9,6 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
         "club" : "1,2,5",
         "baseid" : "5471"
     }
-
-
-Remove
-
-* Attacking Work Rate
-* Birth Date
-* Age
-* Color
-* Defensive Work Rate
-* Head Shot Image Url
-* Height
-* Item type
-* Is Goalkeeper
-* Is Special Type
-* Play Style
-* Position Full
-* Skill Moves
-* Weak Foot
-* Weight
 
 ###Base
 
@@ -99,3 +76,21 @@ Remove
 * Sprint Speed
 * Stamina
 * Vision
+
+###Remove
+
+* Attacking Work Rate
+* Birth Date
+* Age
+* Color
+* Defensive Work Rate
+* Head Shot Image Url
+* Height
+* Item type
+* Is Goalkeeper
+* Is Special Type
+* Play Style
+* Position Full
+* Skill Moves
+* Weak Foot
+* Weight
