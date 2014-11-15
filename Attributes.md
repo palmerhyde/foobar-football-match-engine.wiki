@@ -33,7 +33,6 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
 
 * Goal Keeper - Diving
 * Goal Keeper - Handling
-* Goal Keeper - Kicking
 * Goal Keeper - Positioning
 * Goal Keeper - Reflexes
 
@@ -53,7 +52,6 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
 
 ###Shooting
 
-* Curve
 * Finishing
 * Long Shots
 * Shot power
@@ -66,6 +64,7 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
 * Agility
 * Balance
 * Ball Control
+* Curve
 * Free Kick Accuracy
 * Heading Accuracy
 * Jumping
@@ -84,6 +83,7 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
 * Age
 * Color
 * Defensive Work Rate
+* GK - Kicking
 * Head Shot Image Url
 * Height
 * Item type
