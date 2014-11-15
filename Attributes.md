@@ -10,7 +10,7 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
         "baseid" : "5471"
     }
 
-###Base
+###Personal Information 
 
 * Base Id
 * Club
@@ -67,7 +67,6 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
 * Curve
 * Free Kick Accuracy
 * Heading Accuracy
-* Jumping
 * Penalties
 * Positioning
 * Reactions
@@ -83,6 +82,7 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
 * Age
 * Color
 * Defensive Work Rate
+* Jumping
 * GK - Kicking
 * Head Shot Image Url
 * Height
