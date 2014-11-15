@@ -16,6 +16,8 @@ Partnership battles rely on an additional element called pairs. Every Player car
 
 // TODO: There is also a neutral element with no penalty we need to account for.
 
+// TODO: images
+
 ## Player traits
 
 Occasionally, a card can also buff an additional bonus boost depending on the quality of the card. These “Traits” will randomly trigger, giving your Player a sizable boost to the effected attributes during their battle.
