@@ -10,10 +10,6 @@ Each match in Foo Bar consists of 4 battles, and matches are decided in a best-o
 
 Each battle will focus on a particular core attribute or two which will be the primary way in which the battles are decided. You must choose one or two cards that you feel have the highest rating in those particular attributes for each battle in order to stand the best chance of winning. However, to gain an extra advantage, the game also includes support cards.
 
-## Support cards
-
-Support cards can affect you or your opponent’s attributes during the battle they are used in, and can often be used to compensate for lower attributes depending on the Player used in the battle at hand. While you have two Support options in your deck, you can only use a Support card once per match so choosing the right moment is key.
-
 ## Partnerships
 
 Partnership battles rely on an additional element called pairs. Every Player card has a club and nation. By choosing two Player cards that Pair – in other words, they have the same club or nation you will gain a 10% boost to all attributes for your team during that match. However, if the pairing isn’t correct then you will be incompatible and face a 5% stat penalty.
