@@ -1,5 +1,7 @@
 ## Players
 
+// TODO: Screenshot of player card
+
 ### Name
 
 ### Rating
@@ -19,5 +21,15 @@
 ### Attributes
 
 ## Battles
+
+### Name
+
+### Photo
+
+### Type
+
+### Attacking Attributes
+
+### Defending Attributes
 
 ## Support
