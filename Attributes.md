@@ -18,7 +18,6 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
 * *  Common Name
 * * First Name
 * * Last Name
-* Foot
 * Head shot (Photos)
 * Id
 * League
@@ -77,6 +76,7 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
 * Color
 * Curve
 * Defensive Work Rate
+* Foot
 * Jumping
 * Free kick accuracy 
 * GK - Kicking
