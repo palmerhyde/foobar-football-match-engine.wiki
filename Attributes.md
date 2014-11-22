@@ -54,43 +54,43 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
 
 * Finishing
 * Long Shots
-* Shot power
+* Power
 * Volleys
 
 ###General
 
-* Acceleration
-* Aggression
-* Agility
-* Balance
-* Ball Control
-* Curve
-* Free Kick Accuracy
-* Heading Accuracy
-* Penalties
+* Heading
 * Positioning
-* Reactions
 * Strength
-* Sprint Speed
-* Stamina
 * Vision
 
 ###Remove
 
+* Acceleration
+* Agility
+* Aggression
 * Attacking Work Rate
 * Birth Date
 * Age
+* Balance
+* Ball control
 * Color
+* Curve
 * Defensive Work Rate
 * Jumping
+* Free kick accuracy 
 * GK - Kicking
 * Head Shot Image Url
 * Height
 * Item type
 * Is Goalkeeper
 * Is Special Type
+* Penelties
 * Play Style
 * Position Full
+* Reactions
 * Skill Moves
+* Sprint speed
+* Stamina
 * Weak Foot
 * Weight
