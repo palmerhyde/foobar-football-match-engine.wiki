@@ -37,31 +37,31 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
 
 ###Defending
 
-* Interceptions
-* Marking
-* Sliding Tackle
-* Standing tackle
+* (INT) Interceptions
+* (MAR) Marking
+* (SLT) Sliding Tackle
+* (STT) Standing tackle
 
 ###Attacking
 
-* Crossing
-* Dribbling
-* Long Passing
-* Short Passing
+* (CRO) Crossing
+* (DRI) Dribbling
+* (LPA) Long Passing
+* (SPA) Short Passing
 
 ###Shooting
 
-* Finishing
-* Long Shots
-* Power
-* Volleys
+* (FIN) Finishing
+* (LOS) Long Shots
+* (POW) Power
+* (VOL) Volleys
 
 ###General
 
-* Heading
-* Positioning
-* Strength
-* Vision
+* (HEA) Heading
+* (POS) Positioning
+* (STR) Strength
+* (VIS) Vision
 
 ###Remove
 
