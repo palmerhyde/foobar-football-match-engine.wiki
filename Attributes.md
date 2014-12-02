@@ -21,19 +21,20 @@ https://www.easports.com/uk/fifa/ultimate-team/api/fut/item?jsonParamObject=
 * Head shot (Photos)
 * Id
 * League
+* Level
+* Maximum Level
 * Nation
 * Player Type (Rarity)
 * Position
-* Potential
 * Rating
 * Traits
 
 ###Goalkeeping
 
-* Goal Keeper - Diving
-* Goal Keeper - Handling
-* Goal Keeper - Positioning
-* Goal Keeper - Reflexes
+* (GKD) Goal Keeper - Diving
+* (GKH) Goal Keeper - Handling
+* (GKP) Goal Keeper - Positioning
+* (GKR) Goal Keeper - Reflexes
 
 ###Defending
 
