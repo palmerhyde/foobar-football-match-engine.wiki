@@ -4,9 +4,9 @@
 
 ### Name
 
-### Rating
+### Level
 
-### Potential
+### Maximum Level
 
 ### Club
 
