@@ -3,22 +3,22 @@
 ##Attacking
 
 Short pass 
-(SPA) VS (INT) 
+SPA VS INT 
 
 Long pass  
-(LPA) VS (INT) 
+LPA VS INT
 
 Dribble  
-(DRI) VS (MAR)   
-(DRI) VS (SLT)  
-(DRI) VS (STT)  
+DRI VS MAR   
+DRI VS SLT  
+DRI VS STT  
 
-Cross
-(CRO) VS (HEA)  
-(CRO) VS (INT)  
-(CRO) VS (MAR)  
-(CRO) VS (SLT)  
-(CRO) VS (STT)  
+Cross  
+CRO VS HEA 
+CRO VS INT 
+CRO VS MAR 
+CRO VS SLT  
+CRO VS STT 
 
 ##Shooting
 
