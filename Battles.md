@@ -2,16 +2,16 @@
 
 ##Attacking
 
-Short pass
-(SPA) VS (INT)
+Short pass 
+(SPA) VS (INT) 
 
-Long pass
-(LPA) VS (INT)
+Long pass 
+(LPA) VS (INT) 
 
-Dribble
-(DRI) VS (MAR)
-(DRI) VS (SLT)
-(DRI) VS (STT)
+Dribble 
+(DRI) VS (MAR) 
+(DRI) VS (SLT) 
+(DRI) VS (STT) 
 
 
 ##Shooting
