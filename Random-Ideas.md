@@ -7,7 +7,7 @@
 * Defence/Counter beats Attack
 
 
-**Possession / Chains / Combos**
+**Combos**
 * Goalkeepers can pass to Defenders
 * Defenders can pass to Midfielders
 * Midfielders can pass to Attackers
