@@ -3,8 +3,8 @@
 **Rock Paper Scissors mechanics**
 
 * Attack beats Possession
-* Possession beats Defence
-* Defence beats Attack
+* Possession beats Defence/Counter
+* Defence/Counter beats Attack
 
 
 **Possession / Chains / Combos**
