@@ -38,7 +38,14 @@ Each player card has one move on the top edge of the card and a different one on
 
 Once your card and your opponent’s card are face down, reveal them simultaneously and determine the winner.
 
+**Attack**
+Attacks beat Possession. If you win with an Attack, you can usually followup with a combo. If both card moves are Attack, the card with the highest score wins.
 
+**Possession**
+Possession beat Defence and Counters. If you hit with Possession, you can usually followup with a combo. Many Possessions can also "Switch play" if you don’t follow up with a combo. (See Switch Play...) If both card moves are Possession, the card with the lowest score wins.
+
+**Defence**
+Defence lets you build up more cards. When you defend, you only discard your defend card your opponent plays a possession card. If the opponent attacks, defends or counters, then you return your defend card to your hand at the end of this phase. You draw an extra card if you block an attack.
 
 ### Power Up Phase
 
