@@ -1,21 +1,21 @@
-**Object of the game**
+# Object of the game
 The object of the game is to score more points than your opponent by winning player vs player battles and performing combos.
 
-**Rock Paper Scissors mechanics**
+## Rock Paper Scissors mechanics
 
 * Attack beats Possession
 * Possession beats Defence/Counter
 * Defence/Counter beats Attack
 
 
-**Combos**
+## Combos
 * Goalkeepers can pass to Defenders
 * Defenders can pass to Midfielders
 * Midfielders can pass to Attackers
 * Players with the "Assist" attribute can be passed to by anyone and can pass to Players with the "Goalscorer" attribute
 * Players with the "Goal scorer" attribute can be passed to by players with the "Assist" Attribute
 
-**Turn Sequence**
+## Turn Sequence
 * Draw a card
 *  Player vs Player phase 
     * Play a player card face down 
@@ -24,7 +24,16 @@ The object of the game is to score more points than your opponent by winning pla
     * Loser can play a face-down Goalkeeper to avoid combo damage or a bluff card
     * Winner plays combos if applicable 
     * Loser reveal and discard Goalkeeper/bluff card
-* Power up Phase 
+* Power Up Phase 
     * TBD
-* Clean up Phase - Discard down to 11 cards if you have more than 11 cards. 
+* Clean Up Phase - Discard down to 11 cards if you have more than 11 cards. 
+
+### Draw Phase
+Both players draw a card from their own deck. These phase is skipped on the first turn of the game.
+
+### Player vs Player Phase
+
+### Power Up Phase
+
+### Clean Up Phase
 
