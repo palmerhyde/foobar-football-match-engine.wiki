@@ -32,7 +32,13 @@ The object of the game is to score more points than your opponent by winning pla
 Both players draw a card from their own deck. These phase is skipped on the first turn of the game.
 
 ### Player vs Player Phase
-Play a card from your hand face down. Your opponent plays their card face down at the same time. Each player card has one move on the top edge of the card and a different one on the bottom edge. The edge you put closest to your opponent is the move you’re choosing this turn.
+Play a card from your hand face down. Your opponent plays their card face down at the same time. 
+
+Each player card has one move on the top edge of the card and a different one on the bottom edge. The edge you put closest to your opponent is the move you’re choosing this turn.
+
+Once your card and your opponent’s card are face down, reveal them simultaneously and determine the winner.
+
+
 
 ### Power Up Phase
 
