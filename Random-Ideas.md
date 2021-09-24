@@ -1,4 +1,4 @@
-# Object of the game
+## Object of the game
 The object of the game is to score more points than your opponent by winning player vs player battles and performing combos.
 
 ## Rock Paper Scissors mechanics
