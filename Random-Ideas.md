@@ -7,14 +7,6 @@ The object of the game is to score more points than your opponent by winning pla
 * Possession beats Defence/Counter
 * Defence/Counter beats Attack
 
-
-## Combos
-* Goalkeepers can pass to Defenders
-* Defenders can pass to Midfielders
-* Midfielders can pass to Attackers
-* Players with the "Assist" attribute can be passed to by anyone and can pass to Players with the "Goalscorer" attribute
-* Players with the "Goal scorer" attribute can be passed to by players with the "Assist" Attribute
-
 ## Turn Sequence
 * Draw a card
 *  Player vs Player phase 
@@ -44,7 +36,7 @@ Attacks beat Possession. If you win with an Attack, you can usually followup wit
 
 **Possession** 
 
-Possession beat Defence and Counters. If you hit with Possession, you can usually followup with a combo. Many Possessions can also "Switch play" if you don’t follow up with a combo. (See Switch Play...) If both card moves are Possession, the card with the lowest score wins.
+Possession beat Defence and Counters. If you win with Possession, you can usually followup with a combo. Many Possessions can also "Switch play" if you don’t follow up with a combo. (See Switch Play...) If both card moves are Possession, the card with the lowest score wins.
 
 **Defence** 
 
@@ -59,7 +51,7 @@ When you lose a turn, further damage may be possible if your opponent chooses to
 card from your hand face down. After the opponent finishes their combo, reveal and discard your card. If you revealed a Goalkeeper, moves your opponent played while it was face down don’t damage you and you draw 2 cards. If the card you reveal is not a goalkeeper , then you bluffed and your card did nothing. This kind of bluff can trick the opponent into stopping their combo early.
 
 #### Combos /Passing
-When you hit with an attack or possession, you can continue into a combo.
+When you win with an attack or possession, you can continue into a combo.
 
 * Goalkeepers can pass to Defenders or players with the "Assist" Attribute.
 * Defenders can pass to Midfielders or players with the "Assist" Attribute.
