@@ -67,6 +67,14 @@ When you win with an attack or possession, you can continue into a combo by pass
 
 
 ### Power Up Phase
+During the Power Up phase, you may power up by searching your deck and discard pile for any card. You may discard:
+
+* A pair for 1 Card
+* 3-of-a-kind for 2 Cards 
+* 4-of-a-kind for 3 Cards
+
+
 
 ### Clean Up Phase
+If you have more than 11 cards in your hand, discard down to 11. It’s ok to have more than 11 cards during other parts of the turn.
 
