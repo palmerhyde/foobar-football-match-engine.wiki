@@ -21,9 +21,9 @@ The object of the game is to score more points than your opponent by winning pla
     * Play a player card face down 
     * Reveal player cards simultaneously 
     * Determine winner
-    * Loser can play a face-down Goalkeeper to avoid combo damage or a bluff card
+    * Loser can play a face-down Goalkeeper to avoid combo damage or a bluff card (Advanced)
     * Winner plays combos if applicable 
-    * Loser reveal and discard Goalkeeper/bluff card
+    * Loser reveal and discard Goalkeeper/bluff card (Advanced)
 * Power Up Phase 
     * TBD
 * Clean Up Phase - Discard down to 11 cards if you have more than 11 cards. 
@@ -38,14 +38,27 @@ Each player card has one move on the top edge of the card and a different one on
 
 Once your card and your opponent’s card are face down, reveal them simultaneously and determine the winner.
 
-**Attack**
+**Attack** 
+
 Attacks beat Possession. If you win with an Attack, you can usually followup with a combo. If both card moves are Attack, the card with the highest score wins.
 
-**Possession**
+**Possession** 
+
 Possession beat Defence and Counters. If you hit with Possession, you can usually followup with a combo. Many Possessions can also "Switch play" if you don’t follow up with a combo. (See Switch Play...) If both card moves are Possession, the card with the lowest score wins.
 
-**Defence**
+**Defence** 
+
 Defence lets you build up more cards. When you defend, you only discard your defend card your opponent plays a possession card. If the opponent attacks, defends or counters, then you return your defend card to your hand at the end of this phase. You draw an extra card if you block an attack.
+
+**Counter** 
+
+Countering an attack lets you hit back with one move. When you counter, you discard this card at the end of the phase. If the opponent attacked, you can play any attack or possession card from your hand. You cannot combo after playing this card.
+
+#### Goalkeeper rule
+When you lose a turn, further damage may be possible if your opponent chooses to "Combo". To defend against this you may play a
+card from your hand face down. After the opponent finishes their combo, reveal and discard your card. If you revealed a Goalkeeper, moves your opponent played while it was face down don’t damage you and you draw 2 cards. If the card you reveal is not a goalkeeper , then you bluffed and your card did nothing. This kind of bluff can trick the opponent into stopping their combo early.
+
+
 
 ### Power Up Phase
 
