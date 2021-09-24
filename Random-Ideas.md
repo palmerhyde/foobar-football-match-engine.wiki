@@ -8,16 +8,16 @@ The object of the game is to score more points than your opponent by winning pla
 * Defence/Counter beats Attack
 
 ## Turn Sequence
-* Draw a card
-*  Player vs Player phase 
+* Draw Phase
+*  Player vs Player Phase 
     * Play a player card face down 
     * Reveal player cards simultaneously 
     * Determine winner
+* Combo Phase
     * Loser can play a face-down Goalkeeper to avoid combo damage or a bluff card (Advanced)
     * Winner plays combos if applicable 
-    * Loser reveal and discard Goalkeeper/bluff card (Advanced)
+    * Loser reveal and discard Goalkeeper/bluff card (Advanced)    
 * Power Up Phase 
-    * TBD
 * Clean Up Phase - Discard down to 11 cards if you have more than 11 cards. 
 
 ### Draw Phase
@@ -46,14 +46,9 @@ Defence lets you build up more cards. When you defend, you only discard your def
 
 Countering an attack lets you hit back with one move. When you counter, you discard this card at the end of the phase. If the opponent attacked, you can play any attack or possession card from your hand. You cannot combo after playing this card.
 
-#### Goalkeeper rule
-When you lose a turn, further damage may be possible if your opponent chooses to "Combo". To defend against this you may play a
-card from your hand face down. After the opponent finishes their combo, reveal and discard your card. If you revealed a Goalkeeper, moves your opponent played while it was face down don’t damage you and you draw 2 cards. If the card you reveal is not a goalkeeper , then you bluffed and your card did nothing. This kind of bluff can trick the opponent into stopping their combo early.
+### Combo Phase
 
-#### Switch Play rule
-To Switch Play, end your combo with a Possession move. When you switch play, your opponents defenses are weakened on the next turn. They can’t counter. Also, they can’t defend your odd valued attacks with an even valued defence, and vice versa. For example, if they try to defend with a score of 3 attack with a defence score of 10, they lose the turn. They discard the defense card and don’t draw a card from defending.
-
-#### Combos
+##### Combos
 When you win with an attack or possession, you can continue into a combo by passing to other players in your hand.
 
 * Goalkeepers can pass to Defenders or players with the "Assist" Attribute.
@@ -62,12 +57,17 @@ When you win with an attack or possession, you can continue into a combo by pass
 * Players with the "Assist" attribute can pass to players with the "Goalscorer" Attribute.
 * A Player with the "Goalscorer" Attribute makes your combo end immediately.
 
+#### Goalkeeper rule
+When you lose the Player vs Player phase, further damage may be possible if your opponent chooses to "Combo". To defend against this you may play a card from your hand face down. After the opponent finishes their combo, reveal and discard your card. If you revealed a Goalkeeper, moves your opponent played while it was face down don’t damage you and you draw 2 cards. If the card you reveal is not a goalkeeper , then you bluffed and your card did nothing. This kind of bluff can trick the opponent into stopping their combo early.
+
+#### Switch Play rule
+To Switch Play, end your combo with a Possession move. When you switch play, your opponents defenses are weakened on the next turn. They can’t counter. Also, they can’t defend your odd valued attacks with an even valued defence, and vice versa. For example, if they try to defend with a score of 3 attack with a defence score of 10, they lose the turn. They discard the defense card and don’t draw a card from defending.
+
 #### Combo Examples
 * Player position combos
 * Assist combos
 * Goalscorer combos
 * Counter combos
-
 
 ### Power Up Phase
 During the Power Up phase, you may power up by searching your deck and discard pile for any card. You may discard:
@@ -75,8 +75,6 @@ During the Power Up phase, you may power up by searching your deck and discard p
 * A pair for 1 Card
 * 3-of-a-kind for 2 Cards 
 * 4-of-a-kind for 3 Cards
-
-
 
 ### Clean Up Phase
 If you have more than 11 cards in your hand, discard down to 11. It’s ok to have more than 11 cards during other parts of the turn.
