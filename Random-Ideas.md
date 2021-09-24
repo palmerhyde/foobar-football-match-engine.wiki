@@ -61,11 +61,11 @@ card from your hand face down. After the opponent finishes their combo, reveal a
 #### Combos /Passing
 When you hit with an attack or possession, you can continue into a combo.
 
-* Goalkeepers can pass to Defenders
-* Defenders can pass to Midfielders
-* Midfielders can pass to Attackers
-* Players with the "Assist" attribute can pass to "Goal
-* A "Goalscorer" makes your combo end immediately.
+* Goalkeepers can pass to Defenders or players with the "Assist" Attribute.
+* Defenders can pass to Midfielders or players with the "Assist" Attribute.
+* Midfielders can pass to Attackers or players with the "Assist" Attribute.
+* Players with the "Assist" attribute can pass to players with the "Goalscorer" Attribute.
+* A Player with the "Goalscorer" Attribute makes your combo end immediately.
 
 
 ### Power Up Phase
