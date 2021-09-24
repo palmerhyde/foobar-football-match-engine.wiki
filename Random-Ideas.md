@@ -50,6 +50,9 @@ Countering an attack lets you hit back with one move. When you counter, you disc
 When you lose a turn, further damage may be possible if your opponent chooses to "Combo". To defend against this you may play a
 card from your hand face down. After the opponent finishes their combo, reveal and discard your card. If you revealed a Goalkeeper, moves your opponent played while it was face down don’t damage you and you draw 2 cards. If the card you reveal is not a goalkeeper , then you bluffed and your card did nothing. This kind of bluff can trick the opponent into stopping their combo early.
 
+#### Switch Play rule
+To Switch Play, end your combo with a Possession move. When you switch play, your opponents defenses are weakened on the next turn. They can’t counter. Also, they can’t defend your odd valued attacks with an even valued defence, and vice versa. For example, if they try to defend with a score of 3 attack with a defence score of 10, they lose the turn. They discard the defense card and don’t draw a card from defending.
+
 #### Combos
 When you win with an attack or possession, you can continue into a combo by passing to other players in your hand.
 
