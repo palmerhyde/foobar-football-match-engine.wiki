@@ -58,6 +58,14 @@ Countering an attack lets you hit back with one move. When you counter, you disc
 When you lose a turn, further damage may be possible if your opponent chooses to "Combo". To defend against this you may play a
 card from your hand face down. After the opponent finishes their combo, reveal and discard your card. If you revealed a Goalkeeper, moves your opponent played while it was face down don’t damage you and you draw 2 cards. If the card you reveal is not a goalkeeper , then you bluffed and your card did nothing. This kind of bluff can trick the opponent into stopping their combo early.
 
+#### Combos /Passing
+When you hit with an attack or possession, you can continue into a combo.
+
+* Goalkeepers can pass to Defenders
+* Defenders can pass to Midfielders
+* Midfielders can pass to Attackers
+* Players with the "Assist" attribute can pass to "Goal
+* A "Goalscorer" makes your combo end immediately.
 
 
 ### Power Up Phase
