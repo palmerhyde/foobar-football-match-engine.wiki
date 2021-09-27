@@ -55,9 +55,10 @@ When you win with an attack or possession, you can continue into a combo by pass
 * Defenders can pass to Midfielders.
 * Midfielders can pass to Attackers.
 * All players can pass to a player with the "Assist" Attribute if playing an Attack.
+* Players with the "Assist" attribute can pass to any player if playing an Attack.
 * Players with the "Assist" attribute can pass to players with the "Goalscorer" Attribute if playing an Attack.
-* A Player with the "Goalscorer" Attribute can "Pump" their score by playing duplicate player cards if playing an Attack.
-* A Player with the "Goalscorer" Attribute makes your combo end immediately.
+* A Player with the "Goalscorer" Attribute can "Pump" their score by playing duplicate player cards when passed to by a player with the "Assist" attribute if playing an Attack.
+* A Player with the "Goalscorer" Attribute makes your combo end immediately if playing an Attack
 
 #### Goalkeeper rule
 When you lose the Player vs Player phase, further damage may be possible if your opponent chooses to "Combo". To defend against this you may play a card from your hand face down. After the opponent finishes their combo, reveal and discard your card. If you revealed a Goalkeeper, moves your opponent played while it was face down don’t damage you and you draw 2 cards. If the card you reveal is not a goalkeeper , then you bluffed and your card did nothing. This kind of bluff can trick the opponent into stopping their combo early.
