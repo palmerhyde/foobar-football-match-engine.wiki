@@ -51,10 +51,12 @@ Countering an attack lets you hit back with one move. When you counter, you disc
 ##### Combos
 When you win with an attack or possession, you can continue into a combo by passing to other players in your hand.
 
-* Goalkeepers can pass to Defenders or players with the "Assist" Attribute.
-* Defenders can pass to Midfielders or players with the "Assist" Attribute.
-* Midfielders can pass to Attackers or players with the "Assist" Attribute.
-* Players with the "Assist" attribute can pass to players with the "Goalscorer" Attribute.
+* Goalkeepers can pass to Defenders.
+* Defenders can pass to Midfielders.
+* Midfielders can pass to Attackers.
+* All players can pass to a player with the "Assist" Attribute if playing an Attack.
+* Players with the "Assist" attribute can pass to players with the "Goalscorer" Attribute if playing an Attack.
+* A Player with the "Goalscorer" Attribute can "Pump" their score by playing duplicate player cards if playing an Attack.
 * A Player with the "Goalscorer" Attribute makes your combo end immediately.
 
 #### Goalkeeper rule
