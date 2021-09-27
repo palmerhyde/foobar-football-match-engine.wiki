@@ -59,10 +59,10 @@ When you win with an attack or possession, you can continue into a combo by pass
 * A Player with the "Goalscorer" Attribute can "Pump" their score by playing duplicate player cards when passed to by a player with the "Assist" attribute if playing an Attack.
 * A Player with the "Goalscorer" Attribute makes your combo end immediately if playing an Attack
 
-#### Goalkeeper rule
+#### Goalkeeper (Advanced rule)
 When you lose the Player vs Player phase, further damage may be possible if your opponent chooses to "Combo". To defend against this you may play a card from your hand face down. After the opponent finishes their combo, reveal and discard your card. If you revealed a Goalkeeper, moves your opponent played while it was face down don’t damage you and you draw 2 cards. If the card you reveal is not a goalkeeper , then you bluffed and your card did nothing. This kind of bluff can trick the opponent into stopping their combo early.
 
-#### Switch Play rule
+#### Switch Play (Advanced rule) 
 To Switch Play, end your combo with a Possession move. When you switch play, your opponents defenses are weakened on the next turn. They can’t counter. Also, they can’t defend your odd valued attacks with an even valued defence, and vice versa. For example, if they try to defend with a score of 3 attack with a defence score of 10, they lose the turn. They discard the defense card and don’t draw a card from defending.
 
 #### Combo Examples
