@@ -55,7 +55,6 @@ When you win with an attack or possession, you can continue into a combo by pass
 * Defenders can pass to Midfielders.
 * Midfielders can pass to Attackers.
 * All players can pass to a player with the "Assist" Attribute if playing an Attack.
-* Players with the "Assist" attribute can pass to any player if playing an Attack.
 * Players with the "Assist" attribute can pass to players with the "Goalscorer" Attribute if playing an Attack.
 * A Player with the "Goalscorer" Attribute can "Pump" their score by playing duplicate player cards when passed to by a player with the "Assist" attribute if playing an Attack.
 * A Player with the "Goalscorer" Attribute makes your combo end immediately if playing an Attack
