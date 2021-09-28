@@ -17,8 +17,10 @@ The Players position. Goalkeeper, Defender, Midfielder, Attacker
 ### Team Score
 
 ### Season
+The season when this Card was Curated.
 
 ### Number of
+
 
 ### Club
 The Club the Player played for when this Card was curated. Note, this may be different from the Club the Player plays for today.
