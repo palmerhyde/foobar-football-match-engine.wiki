@@ -32,14 +32,16 @@ The season when this Card was Curated.
 ### Scarcity player
 The Scarcity level of this card. Common, Limited, Rare, Super Rare or Unique
 
-### Number of
+### Collectors Number
+A Sorare Card is an officially licensed digital collectible of a footballer for a particular football season. For the 2021-22 season, 4 levels of scarcity exist for each Sorare Card: Unique (1 copy), Super Rare (10 copies), Rare (100 copies) and Limited (1000 copies). The Collectors Number indicates the order in which the Card was curated. For example a Player with a Collectors number of 63/1000 means this Card was the 63rd Card curated out of 1000 available.
 
+In Sorare, Cards with a common Scarcity do not have collectors numbers.
 
 ### Club
-The Club the Player played for when this Card was curated. Note, this may be different from the Club the Player plays for today. For example in the 2020-2021 season Cristiano Ronaldo played for Juventus. In the 2021-2022 season he plays for Manchester United.
+The Club the Player played for when this Card was curated. Note, this may be differ ent from the Club the Player plays for today. For example in the 2020-2021 season Cristiano Ronaldo played for Juventus. In the 2021-2022 season he plays for Manchester United.
 
 ### Squad Number
-The Squad number assigned to this Player when the Card was curated
+The Squad number assigned to this Player when the Card was curated.
 
 ### Age
 The age of the Player when this Card was curated.
@@ -51,11 +53,15 @@ The National team this player represents.
 A Photo of the Player.
 
 ### Assist Attribute
+If a Player assisted a goal during their teams last match they have the Assist attribute.
+
 A player with an assist attribute can receive passes from any other player and can pass to players with the goal scoring attribute when you have played an attack to start the current turn.  
-
-A Player has an Assist attribute if they assisted a goal in their last match. 
-
+ 
 An Assist is defined by OPTA as "The final touch (pass, pass-come-shot or any other touch) leading to the recipient of the ball scoring a goal."
 
 ### Goalscorer Attribute
-A player w
+If a Player scored 1 or more goals during their last match, they have the Goalscorer attribute.
+
+A Player with the Goalscorer Attribute can "Pump" their score by playing duplicate player cards when passed to by a player with the "Assist" attribute if playing an Attack.
+
+A Player with the "Goalscorer" Attribute makes your combo end immediately if playing an Attack.
