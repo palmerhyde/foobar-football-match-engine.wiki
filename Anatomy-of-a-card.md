@@ -6,7 +6,11 @@
 The Players name.
 
 ### Position
-The Players position. Goalkeeper, Defender, Midfielder, Attacker
+The Players position: 
+* Goalkeeper
+* Defender
+* Midfielder
+* Attacker
 
 ### Primary Move
 The primary move (Top edge) for this Player.
